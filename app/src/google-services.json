@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955003491116",
+    "project_id": "global-innovative-school",
+    "storage_bucket": "global-innovative-school.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955003491116:android:2b77ca368e82cc0e175289",
+        "android_client_info": {
+          "package_name": "com.example.globalinnovativeschool"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhdEpz8wrN756Brg4a8It9NJKqarAkzLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
